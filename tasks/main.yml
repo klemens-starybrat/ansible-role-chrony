@@ -1,0 +1,22 @@
+#SPDX-License-Identifier: BSD-3-Clause
+---
+- name: Ensure chrony is installed.
+  ansible.builtin.apt:
+    name: chrony
+    state: present
+
+- name: Configure chrony.
+  ansible.builtin.template:
+    src: chrony/chrony.conf.j2
+    dest: /etc/chrony/chrony.conf
+    owner: root
+    group: root
+    mode: '0644'
+  notify:
+    - Restart chrony.
+
+- name: Ensure chrony is started and enabled.
+  ansible.builtin.systemd:
+    name: chrony
+    state: started
+    enabled: true

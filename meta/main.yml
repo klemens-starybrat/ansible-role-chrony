@@ -1,0 +1,16 @@
+#SPDX-License-Identifier: BSD-3-Clause
+galaxy_info:
+  author: klemens-st
+  description: An Ansible role that installs chrony on Debian.
+
+  license: license (BSD-3-Clause)
+
+  min_ansible_version: 2.2
+
+
+  galaxy_tags:
+    - ntp
+    - time
+    - chrony
+
+dependencies: []

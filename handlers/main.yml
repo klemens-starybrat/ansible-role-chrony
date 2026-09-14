@@ -1,0 +1,6 @@
+#SPDX-License-Identifier: BSD-3-Clause
+---
+- name: Restart chrony.
+  ansible.builtin.service:
+    name: chrony
+    state: restarted
