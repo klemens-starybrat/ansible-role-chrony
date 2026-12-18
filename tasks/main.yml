@@ -1,4 +1,4 @@
-#SPDX-License-Identifier: BSD-3-Clause
+# SPDX-License-Identifier: BSD-3-Clause
 ---
 - name: Ensure chrony is installed.
   ansible.builtin.apt:
